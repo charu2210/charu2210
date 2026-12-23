@@ -23,7 +23,6 @@ My work spans both sides of AI:
 * 🔬 **Research:** LLM reasoning, belief revision, mechanistic interpretability, evaluation, multimodal retrieval
 * ⚙️ **AI Engineering:** agentic systems, inference pipelines, APIs, structured generation, fault-tolerant AI infrastructure
 * 📊 **Machine Learning:** anomaly detection, forecasting, classification, statistical feature engineering
-* 🧩 **Systems:** concurrent backends, networking, data pipelines, reliable distributed workflows
 
 Currently, my research interests center around **how AI systems reason, update beliefs, represent information internally, and behave under changing or unreliable evidence**.
 
